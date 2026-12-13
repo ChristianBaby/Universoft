@@ -34,7 +34,14 @@ const {
 
 const canonical = new URL(path, SITE_URL).toString();
 const imageUrl = new URL(image, SITE_URL).toString();
-const fullTitle = title.includes(SITE_NAME) ? title : `${title} | ${SITE_NAME}`;
+// Google corta los títulos por ancho (~60 caracteres): el sufijo de marca solo
+// se añade si el título completo cabe; si no, manda el título propio de la página.
+const TITLE_BRAND_SUFFIX = " | Universoft";
+const MAX_TITLE_LENGTH = 60;
+const fullTitle =
+  title.includes("Universoft") || title.length + TITLE_BRAND_SUFFIX.length > MAX_TITLE_LENGTH
+    ? title
+    : `${title}${TITLE_BRAND_SUFFIX}`;
 ---
 
 <!doctype html>
