@@ -51,3 +51,14 @@ La demanda bajó desde julio de 2026: de ~100 en junio a ~7-10 en diciembre para
 La frase literal "software sob medida" casi no se busca; hay que probar otras variantes antes de escribir contenido.
 
 Limitación: Trends da interés relativo y las consultas relacionadas "en ascenso" salen con mucho ruido.
+
+## Google Keyword Planner: Perú (20 dic 2026, dic 2025-nov 2026)
+
+Google solo da rangos porque la cuenta de Ads no tiene gasto. Búsquedas mensuales promedio en Perú.
+
+**De 1.000 a 10.000:** desarrollo de software, diseño de páginas web, tienda virtual, sistema erp.
+**De 100 a 1.000:** desarrollo de software a medida (+900 % interanual), empresa de software, desarrollo de páginas web, sd wan, telefonía ip, sistema crm, automatización de procesos, sistema de facturación electrónica, desarrollo de aplicaciones móviles (-90 %).
+**De 10 a 100:** software a medida, desarrollo de software cusco, backup empresarial, ciberseguridad para empresas, wifi empresarial, chatbot para empresas, software para agencias de turismo.
+**Sin datos (muy poco volumen):** empresa de software cusco, desarrollo de páginas web cusco, auditoría de vulnerabilidades, página web para agencia de turismo.
+
+Lectura: lo genérico de Perú (sin "Cusco") tiene 10 veces más búsquedas que lo local. "Empresa de software cusco" ya es posición 6 pero casi no tiene volumen; el volumen está en "desarrollo de software", "sistema erp", "tienda virtual" y "diseño de páginas web".
