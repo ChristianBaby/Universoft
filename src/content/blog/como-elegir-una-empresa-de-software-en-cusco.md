@@ -47,4 +47,6 @@ Cusco tiene empresas de desarrollo con experiencias distintas. Algunas se enfoca
 
 En Universoft Systems empezamos cada proyecto con un análisis de procesos y una propuesta por etapas. Entregamos el código y la documentación a la empresa cliente, y ofrecemos soporte posterior. Puedes revisar algunos de nuestros sistemas en producción en la [página de desarrollo de software en Cusco](/desarrollo-de-software-cusco) y en nuestros [servicios de desarrollo a medida](/servicios/plataformas).
 
+Si aún dudas entre contratar a un freelancer, armar un equipo propio o trabajar con una empresa, la guía [freelancer, equipo interno o empresa de software](/blog/freelancer-equipo-interno-o-empresa-de-software-como-decidir) compara las tres opciones. Y para recibir propuestas comparables, revisa [cómo pedir una cotización de software a medida](/blog/como-pedir-una-cotizacion-de-software-a-medida-brief-de-requisitos).
+
 Si quieres evaluar tu proyecto con esta guía, [escríbenos](/contacto) y revisamos juntos qué criterios aplican a tu caso.

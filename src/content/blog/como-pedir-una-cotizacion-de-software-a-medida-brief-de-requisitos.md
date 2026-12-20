@@ -8,8 +8,8 @@ cover: "/images/blog/como-pedir-una-cotizacion-de-software-a-medida-brief-de-req
 coverAlt: "Ilustración de una hoja de requisitos con casillas marcadas junto a bloques que se ensamblan en un sistema, símbolo de un brief de software"
 author: "Christian Pumaccahua Cusihuaman"
 readTime: "9 min de lectura"
-draft: true
-reviewed: false
+draft: false
+reviewed: true
 ---
 
 ## Respuesta corta

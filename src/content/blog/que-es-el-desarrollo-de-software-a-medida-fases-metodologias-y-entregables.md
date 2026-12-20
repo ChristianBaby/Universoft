@@ -247,4 +247,6 @@ Conviene cuando el alcance es estable y está documentado con detalle. Si el sis
 - WIPO Lex, *Decreto Legislativo 822, Ley sobre el Derecho de Autor*, Perú (año no verificado en la ficha). https://www.wipo.int/wipolex/es/legislation/details/8237 (se consultó el texto recogido en la ficha; no se leyeron los artículos sobre obras por encargo).
 - Cubix, *Software Development Engagement Models: Fixed Price vs Time & Materials vs Dedicated Team*. Referencia comercial, sin año visible. https://www.cubix.co/blog/software-development-engagement-models/
 
+Para decidir quién lo desarrolla, compara las opciones en [freelancer, equipo interno o empresa de software](/blog/freelancer-equipo-interno-o-empresa-de-software-como-decidir), y para recibir propuestas comparables usa la guía de [cómo pedir una cotización](/blog/como-pedir-una-cotizacion-de-software-a-medida-brief-de-requisitos).
+
 Si quieres revisar el alcance de tu proyecto o la forma de contratarlo, puedes escribirnos desde la [página de contacto](/contacto). Si el proyecto es una plataforma para tu operación, también puedes conocer nuestro [servicio de plataformas](/servicios/plataformas).

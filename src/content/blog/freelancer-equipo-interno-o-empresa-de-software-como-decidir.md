@@ -8,8 +8,8 @@ cover: "/images/blog/freelancer-equipo-interno-o-empresa-de-software-como-decidi
 coverAlt: "Ilustración de tres caminos que parten de un mismo punto y llegan a un sistema de software, símbolo de elegir entre freelancer, equipo propio o empresa"
 author: "Christian Pumaccahua Cusihuaman"
 readTime: "9 min de lectura"
-draft: true
-reviewed: false
+draft: false
+reviewed: true
 ---
 
 ## Respuesta corta
