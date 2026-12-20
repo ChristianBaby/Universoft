@@ -1,9 +1,9 @@
 ---
 title: "Qué es el desarrollo de software a medida: fases, metodologías y entregables"
 seoTitle: "Desarrollo de software a medida: fases y entregables"
-description: "Qué es el desarrollo de software a medida, sus seis fases, los entregables que debes recibir, los modelos de contratación y los riesgos a vigilar."
+description: "Qué es el desarrollo de software a medida (o a la medida): tipos de sistemas, seis fases, entregables, contratación y riesgos al contratar en Perú."
 publishedAt: 2026-11-14
-updatedAt: 2026-11-14
+updatedAt: 2026-12-20
 category: "Software"
 cover: "/images/blog/que-es-el-desarrollo-de-software-a-medida-fases-metodologias-y-entregables-cover.webp"
 coverAlt: "Ilustración de bloques de código que se ensamblan en una aplicación a medida sobre una cuadrícula de planos, símbolo de desarrollo de software a medida"
@@ -15,7 +15,7 @@ reviewed: true
 
 ## Respuesta corta
 
-El desarrollo de software a medida es la creación de un sistema diseñado para los procesos, reglas y usuarios de una empresa, en lugar de adaptar la operación a un producto genérico. Suele avanzar por seis fases (descubrimiento, diseño, desarrollo, pruebas, despliegue y soporte), y cada una debería dejar entregables que puedas revisar. Antes de firmar conviene confirmar qué recibirás al final, quién conserva los derechos sobre el código y qué modelo de contratación se ajusta al alcance.
+El desarrollo de software a medida (también llamado a la medida o personalizado) es la creación de un sistema diseñado para los procesos, reglas y usuarios de una empresa, en lugar de adaptar la operación a un producto genérico. Suele avanzar por seis fases (descubrimiento, diseño, desarrollo, pruebas, despliegue y soporte), y cada una debería dejar entregables que puedas revisar. Antes de firmar conviene confirmar qué recibirás al final, quién conserva los derechos sobre el código y qué modelo de contratación se ajusta al alcance.
 
 ## Puntos clave
 
@@ -37,6 +37,54 @@ El desarrollo de software a medida es el proceso de diseñar, construir, probar 
 Esto no significa que todo deba construirse desde cero. Muchos proyectos usan librerías, servicios en la nube y componentes existentes, y programan a medida solo lo que aporta una ventaja propia. Por eso conviene distinguir qué partes son diferenciadoras y cuáles pueden comprarse. El artículo [software a medida frente a soluciones genéricas](/blog/software-a-medida-vs-soluciones-genericas) profundiza en esa decisión.
 
 Para el cliente, el resultado de un proyecto es un conjunto de piezas: el sistema en funcionamiento, el código que lo sostiene, la documentación que permite entenderlo y los accesos para operarlo. La calidad de la relación con el proveedor depende en gran medida de que esas piezas estén definidas desde el principio.
+
+## ¿Software a medida, a la medida o personalizado? Es lo mismo
+
+En Perú y en el resto de Latinoamérica el mismo concepto se nombra de varias formas, y todas apuntan a lo mismo: un sistema construido para una empresa concreta.
+
+| Expresión | Dónde se usa | Qué significa |
+|---|---|---|
+| Software a medida | Perú y España, sobre todo en contextos técnicos | Sistema diseñado para los procesos de una empresa |
+| Software a la medida | México, Colombia, Chile y gran parte de Latinoamérica | Es la misma idea con otra preposición |
+| Software personalizado | Uso comercial en toda la región | A veces se usa también para un producto genérico configurado; conviene preguntar qué se programa realmente |
+| Desarrollo de software *custom* | Contextos de habla inglesa y proveedores internacionales | Término inglés de *custom software development* |
+
+*Tabla. Variantes del mismo término. Elaboración propia a partir del uso observado en proveedores y buscadores; no es una definición normativa.*
+
+Una precaución: "personalizado" puede significar dos cosas distintas. Si un proveedor te ofrece un "sistema personalizado", pregunta si se programa desde cero para ti o si es un producto ya hecho al que se le cambian colores, logo y algunos campos. Ambas opciones son legítimas, pero cuestan y se mantienen de forma distinta.
+
+## Qué tipos de sistemas se desarrollan a medida
+
+No todo proyecto a medida es "un sistema grande". Estos son los tipos más habituales en empresas medianas y pequeñas:
+
+| Tipo de sistema | Para qué sirve | Ejemplo de uso |
+|---|---|---|
+| Sistema de gestión interna | Reemplaza hojas de cálculo y procesos manuales | Control de pedidos, inventario o reservas |
+| Plataforma o portal web | Da a clientes o socios acceso a información y trámites | Portal donde un cliente consulta su estado de cuenta |
+| Integraciones y APIs | Conecta sistemas que hoy no se hablan entre sí | Que la tienda, el sistema contable y el almacén compartan datos |
+| Aplicación móvil o PWA | Lleva una operación al celular de personal o clientes | Toma de datos en campo o seguimiento de entregas |
+| Automatización de procesos | Elimina tareas repetitivas | Aprobaciones, recordatorios y reportes automáticos |
+
+*Tabla. Tipos de proyectos a medida más comunes. Elaboración propia; las categorías no son excluyentes.*
+
+Para decidir entre una app instalada o una web instalable, revisa la guía de [app móvil o PWA](/blog/app-movil-o-pwa-que-conviene-a-tu-empresa-en-peru). Si el objetivo es conectar lo que ya tienes, empieza por [integración de sistemas](/blog/integracion-de-sistemas-como-conectar-tus-plataformas-sin-perder-datos).
+
+## Cuándo conviene el software a medida y cuándo no
+
+Construir a medida no siempre es la mejor decisión. Estas señales ayudan a decidir:
+
+**Suele convenir cuando:**
+- Tu forma de operar es lo que te diferencia y un producto genérico te obligaría a cambiarla.
+- Ya pagas varias licencias y además mantienes hojas de cálculo para llenar los vacíos.
+- Necesitas que varios sistemas compartan datos y ninguna herramienta lo hace bien.
+- Tienes volumen suficiente para que ahorrar tiempo en el proceso justifique la inversión.
+
+**Suele no convenir cuando:**
+- Tu proceso es estándar y un producto existente lo cubre con configuración.
+- Aún no sabes qué proceso quieres resolver. En ese caso empieza por un [MVP](/blog/que-es-un-mvp-y-como-validar-una-idea-de-software) o por documentar el proceso.
+- No hay nadie en tu empresa que pueda decidir y validar cada entrega: el proyecto se estancará sin importar el proveedor.
+
+Si dudas entre un producto de mercado y construir, la comparación de [software a medida frente a soluciones genéricas](/blog/software-a-medida-vs-soluciones-genericas) y la de [ERP frente a desarrollo a medida](/blog/erp-a-medida-vs-software-generico-cuando-conviene-cada-uno) desarrollan el análisis con más detalle.
 
 ## Las seis fases del ciclo de vida del software
 
@@ -136,6 +184,18 @@ Los proyectos de software a medida fallan por razones que suelen verse desde el 
 
 Es la creación de un sistema diseñado para los procesos y usuarios de una empresa específica. A diferencia de un producto genérico, se ajusta a las reglas del negocio y puede integrarse con otros sistemas.
 
+### ¿Es lo mismo software a medida que software a la medida?
+
+Sí. Son dos formas de nombrar el mismo concepto: un sistema construido para los procesos de una empresa concreta. "A medida" se oye más en Perú y España, y "a la medida" en México, Colombia, Chile y otros países de la región. "Personalizado" puede significar lo mismo, o un producto genérico configurado, así que conviene preguntar qué se programa realmente.
+
+### ¿Cuándo no conviene desarrollar software a medida?
+
+Cuando tu proceso es estándar y un producto existente lo cubre, cuando todavía no tienes claro qué problema resolver o cuando nadie en tu empresa puede decidir y validar cada entrega. En esos casos es mejor empezar con un producto de mercado o con un MVP.
+
+### ¿Qué tipos de sistemas se desarrollan a medida?
+
+Los más comunes son sistemas de gestión interna, portales web para clientes, integraciones entre sistemas, aplicaciones móviles o PWA y automatizaciones de procesos. La sección de tipos de sistemas de esta guía los compara.
+
 ### ¿Cuánto cuesta el desarrollo de software a medida?
 
 Depende del alcance, del modelo de contratación y del equipo que lo construye. Esta guía no muestra cifras porque no hay una fuente pública verificada que aplique a todos los casos. Para rangos y ejemplos, revisa la guía sobre [costos de una plataforma a medida en Perú](/blog/cuanto-cuesta-desarrollar-una-plataforma-a-medida-en-peru).
@@ -178,7 +238,7 @@ Conviene cuando el alcance es estable y está documentado con detalle. Si el sis
 
 **Soporte:** atención posterior al lanzamiento para resolver incidencias, aplicar actualizaciones y atender mejoras.
 
-*Última revisión: 14 de noviembre de 2026.*
+*Última revisión: 20 de diciembre de 2026. Se agregaron las secciones sobre terminología, tipos de sistemas y cuándo conviene (o no) desarrollar a medida.*
 
 ## Fuentes y lecturas recomendadas
 
