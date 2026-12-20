@@ -39,3 +39,15 @@ Fuente principal: https://github.com/ZensInk/awesome-open-source-seo
 - Astro enruta idiomas pero no genera `hreflang`: hay que emitirlo en el HTML del servidor, solo cuando la traducción existe.
 - Subdirectorios (`/en/`, `/pt/`) en lugar de subdominios.
 - Guía oficial: https://developers.google.com/search/docs/advanced/crawling/localized-versions
+
+## Google Trends: primera lectura (20 dic 2026, últimos 12 meses)
+
+Valores relativos (100 = pico de la comparación), no son volumen de búsquedas.
+
+**Estados Unidos (inglés), promedio:** software development company 38, custom software development 17, business process automation 11, AI chatbot for business 4, custom CRM development 1.
+La demanda bajó desde julio de 2026: de ~100 en junio a ~7-10 en diciembre para "software development company". Puede ser estacional; conviene repetir en enero.
+
+**Brasil (portugués), promedio:** empresa de software 70, automação de processos 34, sistema personalizado 2, desenvolvimento de software sob medida 1, chatbot para empresas 0.
+La frase literal "software sob medida" casi no se busca; hay que probar otras variantes antes de escribir contenido.
+
+Limitación: Trends da interés relativo y las consultas relacionadas "en ascenso" salen con mucho ruido.
