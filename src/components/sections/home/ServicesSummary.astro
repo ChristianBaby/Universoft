@@ -4,7 +4,7 @@ import Icon from "@/components/ui/Icon.astro";
 import { SERVICES, SUPPORT_BLOCK } from "@/lib/constants/services";
 import { iconSlug } from "@/lib/utils/icons";
 
-const MAIN_IDS = ["plataformas", "web"];
+const MAIN_IDS = ["plataformas", "erp-contabilidad", "web", "automatizacion"];
 const mainServices = SERVICES.filter((service) => MAIN_IDS.includes(service.id));
 const supportServices = SERVICES.filter((service) => !MAIN_IDS.includes(service.id));
 ---

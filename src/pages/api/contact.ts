@@ -16,6 +16,13 @@ interface ContactPayload {
 
 const SERVICE_LABELS: Record<string, string> = {
   plataformas: "Desarrollo de software a medida",
+  "erp-contabilidad": "Sistemas ERP, contables y facturación electrónica",
+  automatizacion: "Automatización de procesos con inteligencia artificial",
+  "plataformas-educativas": "Plataformas educativas y aulas virtuales",
+  seo: "Posicionamiento SEO y visibilidad en Google",
+  "correo-corporativo": "Correo corporativo con tu dominio",
+  "consultoria-tecnologica": "Consultoría tecnológica para empresas",
+  "datos-e-ia": "Análisis de datos e inteligencia artificial",
   web: "Páginas web y presencia en Google",
   telecomunicaciones: "Redes y comunicaciones empresariales",
   ciberseguridad: "Ciberseguridad para empresas",

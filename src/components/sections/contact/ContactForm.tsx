@@ -1,6 +1,6 @@
 import { useEffect, useState } from "react";
 
-type ServiceOption = "plataformas" | "web" | "telecomunicaciones" | "ciberseguridad" | "";
+type ServiceOption = "plataformas" | "erp-contabilidad" | "automatizacion" | "plataformas-educativas" | "seo" | "correo-corporativo" | "consultoria-tecnologica" | "datos-e-ia" | "web" | "telecomunicaciones" | "ciberseguridad" | "";
 
 interface FormData {
   name: string;
@@ -26,6 +26,13 @@ const TIMELINE_OPTIONS = ["Lo antes posible", "En 1 a 3 meses", "Más de 3 meses
 
 const SERVICE_OPTIONS: { value: Exclude<ServiceOption, "">; label: string }[] = [
   { value: "plataformas", label: "Plataformas virtuales" },
+  { value: "erp-contabilidad", label: "Sistemas ERP, contables y facturación electrónica" },
+  { value: "automatizacion", label: "Automatización de procesos con IA" },
+  { value: "plataformas-educativas", label: "Plataformas educativas y aulas virtuales" },
+  { value: "seo", label: "Posicionamiento SEO" },
+  { value: "correo-corporativo", label: "Correo corporativo" },
+  { value: "consultoria-tecnologica", label: "Consultoría tecnológica" },
+  { value: "datos-e-ia", label: "Análisis de datos e inteligencia artificial" },
   { value: "web", label: "Página web informativa" },
   { value: "telecomunicaciones", label: "Redes y comunicaciones empresariales" },
   { value: "ciberseguridad", label: "Ciberseguridad para empresas" },
